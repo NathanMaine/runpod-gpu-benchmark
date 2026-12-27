@@ -6,6 +6,25 @@ I started writing it during the [OpenAI Parameter Golf](https://github.com/opena
 
 ---
 
+<!-- current-status:start -->
+## Current status
+
+Last update applied: 2026-12-27.
+
+**Changed in this update**
+
+- Updated `.gitignore`.
+
+**Checked**
+
+- Scripts and manifest files parse.
+
+**Not checked**
+
+- Nothing was run.
+- Needs an NVIDIA GPU. That part was not tested.
+<!-- current-status:end -->
+
 ## Recognition
 
 Two things happened during and after the competition that I didn't expect and want to record here.
